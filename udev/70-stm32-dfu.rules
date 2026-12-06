@@ -1,0 +1,2 @@
+# Native STM32 system bootloader only. Active local desktop session access.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", MODE="0660", TAG+="uaccess"

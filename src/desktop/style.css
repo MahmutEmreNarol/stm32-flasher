@@ -1,0 +1,432 @@
+window,
+.app-root {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  color: #243330;
+  background-color: #f4f6f3;
+}
+
+.sidebar {
+  background-color: #152d34;
+  color: #d8e5e3;
+  min-width: 198px;
+  padding: 24px 18px;
+  border-right: 1px solid #10242a;
+}
+
+.sidebar label {
+  color: #d8e5e3;
+}
+
+.brand-mark {
+  font-weight: 800;
+  font-size: 18px;
+  color: #38bfa8;
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.brand-caption {
+  font-size: 11px;
+  color: #7d9e99;
+}
+
+.sidebar-heading {
+  font-size: 11px;
+  font-weight: 700;
+  color: #658c85;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.board-title {
+  font-weight: 600;
+  font-size: 13px;
+  color: #e6f2f0;
+}
+
+.board-subtitle {
+  font-size: 11px;
+  color: #7d9e99;
+}
+
+.step-number {
+  font-weight: 700;
+  font-size: 11px;
+  color: #38bfa8;
+  background-color: #1e3f48;
+  border-radius: 12px;
+  min-width: 22px;
+  min-height: 22px;
+  padding: 2px 6px;
+}
+
+.step-title {
+  font-weight: 600;
+  font-size: 13px;
+  color: #f0f7f6;
+}
+
+.step-caption {
+  font-size: 11px;
+  color: #7d9e99;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #1d3b44;
+  padding-top: 16px;
+}
+
+.workspace {
+  background-color: #f4f6f3;
+  padding: 26px 28px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  color: #137568;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #162421;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #5d6e6a;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e1e6df;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+}
+
+.section-index {
+  font-weight: 700;
+  font-size: 12px;
+  color: #137568;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1e2d2a;
+}
+
+.field-label {
+  font-weight: 600;
+  font-size: 12px;
+  color: #2d3e3a;
+  margin-bottom: 4px;
+}
+
+.hint,
+.subtle {
+  font-size: 11px;
+  color: #778985;
+}
+
+.mono {
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.danger-text {
+  color: #c04253;
+}
+
+.status-pill {
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 4px 10px;
+  background-color: #e5ece8;
+  color: #40524e;
+}
+
+.status-connected {
+  background-color: #daf0e4;
+  color: #1d6943;
+}
+
+.plan-strip {
+  background-color: #ecf2ee;
+  border-radius: 10px;
+  padding: 12px 16px;
+  border: 1px solid #dbe4dd;
+}
+
+.metric-value {
+  font-size: 19px;
+  font-weight: 700;
+  color: #162421;
+}
+
+.metric-label {
+  font-size: 11px;
+  color: #6a7d79;
+}
+
+.file-zone {
+  background-color: #fafbf9;
+  border: 2px dashed #cfd9d4;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.file-zone:hover {
+  background-color: #f1f7f5;
+  border-color: #137568;
+}
+
+.file-name {
+  font-weight: 600;
+  font-size: 13px;
+  color: #1d2d2a;
+}
+
+.file-meta {
+  font-size: 11px;
+  color: #70847f;
+}
+
+.notice {
+  border-radius: 10px;
+  padding: 12px 16px;
+  border: 1px solid #dce2de;
+  background-color: #f9fbf9;
+}
+
+.notice-title {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.notice-body {
+  font-size: 12px;
+}
+
+.success-notice {
+  background-color: #edf7f1;
+  border-color: #bcdfcb;
+  color: #216140;
+}
+
+.notice.confirmation {
+  background-color: #fbf6ec;
+  border-color: #ebdcba;
+  color: #8c6014;
+}
+
+.error-notice {
+  background-color: #fcf1f2;
+  border-color: #f3c9cd;
+  color: #9c293a;
+}
+
+button {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  border: 1px solid #cad4cf;
+  background-color: #ffffff;
+  color: #243531;
+}
+
+button:hover {
+  background-color: #f1f5f3;
+  border-color: #b5c3bd;
+}
+
+button.primary {
+  min-height: 42px;
+  padding: 0 20px;
+  background-color: #137568;
+  color: #ffffff;
+  border: none;
+}
+
+button.primary:hover {
+  background-color: #0e6055;
+}
+
+button.primary:active {
+  background-color: #09473f;
+}
+
+button.primary:disabled {
+  background-color: #92b8b1;
+  color: #e5f0ee;
+}
+
+button.secondary {
+  background-color: #ebf3f0;
+  color: #137568;
+  border: 1px solid #c4d7d0;
+}
+
+button.secondary:hover {
+  background-color: #deece7;
+}
+
+button.ghost {
+  background-color: transparent;
+  border-color: transparent;
+  color: #3b504b;
+}
+
+button.ghost:hover {
+  background-color: #e6edea;
+}
+
+button.compact {
+  min-height: 30px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+
+button.link-button {
+  background-color: transparent;
+  border: none;
+  color: #137568;
+  padding: 0;
+  min-height: 24px;
+  text-decoration-line: underline;
+}
+
+entry {
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #cad4cf;
+  background-color: #ffffff;
+  color: #1e2d2a;
+}
+
+entry:focus {
+  border-color: #137568;
+}
+
+dropdown > button {
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #cad4cf;
+  background-color: #ffffff;
+  color: #1e2d2a;
+}
+
+progressbar trough {
+  min-height: 8px;
+  border-radius: 4px;
+  background-color: #e1e7e3;
+}
+
+progressbar progress {
+  min-height: 8px;
+  border-radius: 4px;
+  background-color: #137568;
+}
+
+.progress-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #4b5e5a;
+}
+
+textview.log,
+.log textview {
+  background-color: #122126;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+textview.log text,
+.log textview text {
+  font-family: monospace;
+  font-size: 11px;
+  background-color: #122126;
+  color: #92b8b0;
+}
+
+checkbutton {
+  font-size: 12px;
+  color: #2b3d39;
+}
+
+checkbutton check {
+  min-width: 16px;
+  min-height: 16px;
+  border-radius: 4px;
+  border: 1px solid #cad4cf;
+}
+
+checkbutton:checked check {
+  background-color: #137568;
+  border-color: #137568;
+  color: #ffffff;
+}
+
+expander title {
+  font-weight: 600;
+  color: #2b3d39;
+}
+
+tooltip {
+  background-color: #152d34;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 11px;
+}
+
+.footer {
+  padding-top: 18px;
+  border-top: 1px solid #e1e7e2;
+}
+
+/* Integration refinements: hierarchy, sectors and keyboard focus. */
+.sidebar .brand-caption, .sidebar .board-subtitle, .sidebar .step-caption { color: #91aaa6; }
+.sidebar .brand-title { color: #ffffff; }
+.sidebar .step-title, .sidebar .board-title { color: #eef4ef; }
+.sidebar .brand-mark, .sidebar .step-number { color: #6bd0b4; }
+.sector { background: #edf0ec; color: #87948e; border-radius: 4px; padding: 3px 0; font-size: 10px; }
+.sector-active { background: #137568; color: #ffffff; }
+.file-icon { color: #598f80; }
+button:focus-visible, entry:focus-visible { outline: 2px solid #359b88; outline-offset: 2px; }
+button:disabled { opacity: 0.58; }
+button.primary:disabled { opacity: 1; }
+.card { padding: 16px 20px; margin-bottom: 14px; }
+.file-zone { padding: 12px 14px; border-width: 1px; }
+.plan-strip { padding: 10px 14px; }
+.metric-value { font-size: 18px; }
+checkbutton label { font-size: 11px; }
+.file-type { color: #397667; background: #e5eee8; border: 1px solid #d4e2d9; border-radius: 6px; font-size: 9px; font-weight: 800; min-width: 32px; min-height: 38px; }
+progressbar trough { background-image: none; background-color: #e1e7e3; border: 0; box-shadow: none; min-height: 6px; }
+progressbar progress { background-image: none; background-color: #137568; border: 0; box-shadow: none; min-height: 6px; }
+checkbutton check { background-image: none; background-color: #ffffff; }
+checkbutton:checked check { background-image: none; background-color: #137568; }
+scrollbar slider { min-width: 5px; min-height: 24px; border: 0; }
+scrollbar.horizontal slider { min-width: 24px; min-height: 5px; }
+button.primary { background-image: none; background-color: #137568; box-shadow: none; }
+button.primary:hover { background-color: #0e6055; }
+button.primary:disabled { background-image: none; background-color: #d5e4de; color: #738d83; opacity: 1; }
+button.secondary { background-image: none; box-shadow: none; }
+button.ghost { background-image: none; box-shadow: none; border-color: transparent; }
+.sidebar separator { background-color: #294449; min-height: 1px; }
+.sidebar { min-width: 164px; }
+.card { border-radius: 10px; }
+.plan-strip { border-radius: 6px; }
+.status-pill { border-radius: 6px; }

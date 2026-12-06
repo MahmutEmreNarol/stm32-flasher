@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="25" fill="#152d34"/>
+  <g stroke="#58988b" stroke-width="3">
+    <path d="M36 22v12m14-12v12m14-12v12m14-12v12m14-12v12M36 94v12m14-12v12m14-12v12m14-12v12m14-12v12M22 36h12M22 50h12M22 64h12M22 78h12M22 92h12M94 36h12M94 50h12M94 64h12M94 78h12M94 92h12"/>
+    <rect x="34" y="34" width="60" height="60" rx="5" fill="#1c3a40"/>
+  </g>
+  <text x="64" y="75" text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="700" fill="#e1eee6">F4</text>
+  <circle cx="42" cy="42" r="2" fill="#6bd0b4"/>
+</svg>

@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+FLASHER_APP_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$FLASHER_APP_DIR/bin/stm32-flasher-desktop" "$@"

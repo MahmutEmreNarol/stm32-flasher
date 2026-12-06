@@ -1,0 +1,28 @@
+[package]
+name = "stm32-flasher"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.92"
+description = "Small STM32F407VG native USB DFU flasher with read-back verification"
+license = "MIT"
+default-run = "stm32-flasher-desktop"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:gtk"]
+
+[[bin]]
+name = "stm32-flasher-desktop"
+path = "src/bin/stm32-flasher-desktop.rs"
+required-features = ["desktop"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+rusb = { version = "0.9.4", features = ["vendored"] }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_10"], optional = true }
+probe-rs = { version = "0.32", default-features = false, features = ["builtin-targets"] }
+
+[profile.release]
+lto = true
+strip = true
